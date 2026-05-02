@@ -1,0 +1,16 @@
+import random
+
+target = random.randint(1, 100)
+guess = None
+
+print("I'm thinking of a number between 1 and 100.")
+
+while guess != target:
+    guess = int(input("Enter your guess: "))
+    
+    if guess < target:
+        print("Too low!")
+    elif guess > target:
+        print("Too high!")
+    else:
+        print("You got it!")
